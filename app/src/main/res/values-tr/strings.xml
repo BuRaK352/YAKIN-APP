@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Turkish locale — all strings are already Turkish in the default values/strings.xml.
+     This file explicitly declares Turkish so Android picks up the correct locale. -->
+<resources>
+    <string name="app_name">YAKIN</string>
+
+    <string name="btn_save">Kaydet</string>
+    <string name="btn_cancel">İptal</string>
+    <string name="btn_ok">Tamam</string>
+    <string name="btn_back">Geri</string>
+    <string name="btn_sign_in">Giriş Yap</string>
+    <string name="btn_register">Kayıt Ol</string>
+    <string name="btn_sign_out">Çıkış Yap</string>
+    <string name="btn_delete_account">Hesabı Sil</string>
+    <string name="lbl_email">E-posta</string>
+    <string name="lbl_password">Şifre</string>
+    <string name="lbl_name">Ad Soyad</string>
+    <string name="lbl_phone">Telefon Numarası</string>
+    <string name="lbl_notes">Notlar</string>
+    <string name="lbl_settings">Ayarlar</string>
+
+    <string name="role_care_recipient">Bakım Alan</string>
+    <string name="role_caregiver">Bakıcı</string>
+    <string name="onboarding_who_are_you">Sen kimsin?</string>
+    <string name="forgot_password">Şifremi Unuttum</string>
+    <string name="no_account">Hesabın yok mu? Kayıt Ol</string>
+    <string name="already_account">Zaten hesabın var mı? Giriş Yap</string>
+
+    <string name="screen_medication_list">İlaçlarım</string>
+    <string name="screen_medication_add">İlaç Ekle</string>
+    <string name="screen_medication_edit">İlacı Düzenle</string>
+    <string name="btn_add_medication">İlaç Ekle</string>
+    <string name="btn_mark_taken">Aldım</string>
+    <string name="lbl_medication_name">İlaç adı</string>
+    <string name="lbl_dosage">Kullanım talimatları</string>
+    <string name="lbl_schedule_times">Kullanım Saatleri</string>
+    <string name="medication_no_medications">Henüz ilaç eklenmedi</string>
+    <string name="screen_medication_management">İlaç Yönetimi</string>
+
+    <string name="btn_sos">YARDIM ÇAĞIR</string>
+    <string name="sos_sent">Yardım isteği gönderildi</string>
+    <string name="screen_sos_alerts">SOS Uyarıları</string>
+    <string name="sos_no_active">Aktif SOS uyarısı yok</string>
+    <string name="btn_resolve">Çözüldü</string>
+
+    <string name="screen_appointments">Randevularım</string>
+    <string name="btn_add_appointment">Randevu Ekle</string>
+    <string name="screen_appointment_add">Randevu Ekle</string>
+    <string name="screen_appointment_edit">Randevuyu Düzenle</string>
+    <string name="lbl_doctor_name">Doktor Adı</string>
+    <string name="lbl_clinic_name">Klinik / Hastane</string>
+    <string name="lbl_appointment_date">Tarih ve Saat</string>
+    <string name="lbl_reminder">Hatırlatıcı</string>
+    <string name="appointment_no_appointments">Henüz randevu yok</string>
+    <string name="appointment_reminder_desc">24 saat öncesinde bildirim gönder</string>
+
+    <string name="screen_contacts">Kişilerim</string>
+    <string name="screen_contact_management">Kişileri Yönet</string>
+    <string name="btn_add_contact">Kişi Ekle</string>
+    <string name="lbl_emergency_bypass">Acil Durum Bypass</string>
+    <string name="emergency_bypass_desc">Bu kişi her zaman arayabilir</string>
+    <string name="contact_no_contacts">Henüz kişi yok</string>
+    <string name="contact_approved">Onaylı</string>
+    <string name="contact_blocked">Engelli</string>
+    <string name="contact_added_by_caregiver">Bakıcı tarafından eklendi</string>
+
+    <string name="screen_check_in">İyiyim Bildirimi</string>
+    <string name="btn_check_in">İyiyim</string>
+    <string name="check_in_prompt">Bakıcınıza iyi olduğunuzu bildirin</string>
+
+    <string name="screen_settings">Ayarlar</string>
+    <string name="settings_fall_detection">Düşme Algılama</string>
+    <string name="settings_fall_detection_desc">Düşmeleri otomatik algıla ve bakıcını uyar</string>
+    <string name="settings_geofence">Güvenli Bölge Uyarısı</string>
+    <string name="settings_geofence_desc">Evden çıktığınızda bakıcınızı uyar</string>
+    <string name="settings_hydration">Su İçme Hatırlatıcısı</string>
+    <string name="settings_hydration_desc">Her 2 saatte bir su içme bildirimi gönder</string>
+    <string name="settings_privacy">Gizlilik ve Veriler</string>
+    <string name="settings_version">Versiyon</string>
+
+    <string name="notif_hydration_title">Su İçme Vakti</string>
+    <string name="notif_hydration_body">Bir bardak su içmeyi unutmayın.</string>
+    <string name="notif_fall_title">Düşme Algılandı</string>
+    <string name="notif_fall_body">Bir düşme algılandı. Yardıma ihtiyacınız var mı?</string>
+    <string name="notif_medication_title">İlaç Zamanı</string>
+    <string name="notif_medication_body">%1$s alma zamanı geldi.</string>
+    <string name="notif_inactivity_title">Kontrol Hatırlatması</string>
+    <string name="notif_inactivity_body">Bakım alanınızdan uzun süredir haber yok.</string>
+    <string name="notif_appointment_title">Yaklaşan Randevu</string>
+    <string name="notif_sos_title">SOS Uyarısı!</string>
+    <string name="notif_sos_body">Bakım alanınız yardım çağırıyor.</string>
+    <string name="notif_geofence_title">Güvenli Bölge Uyarısı</string>
+    <string name="notif_geofence_body">Bakım alanınız ev bölgesini terk etti.</string>
+    <string name="notif_low_battery_title">Düşük Pil</string>
+    <string name="notif_low_battery_body">Bakım alanınızın pil seviyesi düşük.</string>
+
+    <string name="onboarding_welcome">YAKIN\'a Hoş Geldiniz</string>
+    <string name="onboarding_permissions_title">İzinler Gerekli</string>
+    <string name="onboarding_pairing_title">Eşleştirme</string>
+    <string name="onboarding_complete_title">Hazırsınız!</string>
+
+    <string name="caregiver_no_pair">Eşleştirilmiş bakım alan yok</string>
+    <string name="caregiver_no_pair_desc">Bakım alanınızdan eşleştirme kodu isteyin</string>
+    <string name="btn_medication_management">İlaç Yönetimi</string>
+    <string name="btn_medication_management_desc">Bakım alanınızın ilaçlarını yönetin ve fotoğraf ekleyin</string>
+    <string name="btn_activity_timeline">Aktivite Geçmişi</string>
+    <string name="btn_medication_history">İlaç Geçmişi</string>
+    <string name="btn_manage_contacts">Kişileri Yönet</string>
+    <string name="easy_launcher">Kolay Ev Ekranı</string>
+    <string name="easy_launcher_desc">Bakım alanınız için büyük yazılı basit ekran</string>
+</resources>

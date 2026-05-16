@@ -1,0 +1,50 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local machine paths (Android SDK location, etc.)
+local.properties
+
+# Android Studio / IntelliJ (selective; keeps codeStyles if you track them)
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries/
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/misc.xml
+.idea/deploymentTargetDropDown.xml
+.idea/render.experimental.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/shelf/
+
+# Signing (never commit keys)
+*.jks
+*.keystore
+*.keystore.properties
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# Captures, profiling
+captures/
+*.hprof
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Kotlin incremental (Gradle 8+)
+.kotlin/

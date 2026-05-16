@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude sensitive data from cloud backup -->
+    <exclude domain="sharedpref" path="yakin_device.xml" />
+    <exclude domain="database" path="yakin_database.db" />
+</full-backup-content>
